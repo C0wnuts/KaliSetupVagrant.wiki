@@ -10,7 +10,7 @@
 
 ## User
 
-The login user is : 
+The default user is : 
 | login | Password |
 |-------|----------|
 |  kali |   kali   |
