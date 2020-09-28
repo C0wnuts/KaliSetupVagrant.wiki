@@ -7,3 +7,10 @@
 3. Go inside KaliSetupVagrant directory with cmd
 4. Type ``` vagrant up ```
 5. Enjoy
+
+## User
+
+The login user is : 
+| login | Password |
+|-------|----------|
+|  kali |   kali   |
