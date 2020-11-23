@@ -10,7 +10,12 @@
 
 ## User
 
-The default user is : 
+The default user can be one of the following (I don't know why sometimes it's one and sometimes it's the other.): 
 | login | Password |
 |-------|----------|
 |  kali |   kali   |
+|vagrant|  vagrant |
+
+## Clipboard bug
+
+Sometimes when the machine is launched, the clipboard shared between the host machine and the VM does not work. Once the VM is fully launched, just copy a string into the VM to initialize the clipboard of the VM and then copy a string into the host machine to initialize the host machine clipboard. You can now copy/paste informations between the VM and the host machine.
