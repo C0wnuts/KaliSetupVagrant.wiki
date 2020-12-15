@@ -31,8 +31,12 @@ Sometimes when the machine is launched, the clipboard shared between the host ma
 ## Known installation issues
 
 The installation of crackmapexec may sometimes be broken.
-If this is the case, type the commands : 
-```pipx ensurepath
-pipx install crackmapexec --force
-pipx ensurepath```
+If this is the case, type the following commands : 
+
+```pipx ensurepath```
+
+```pipx install crackmapexec --force```
+
+```pipx ensurepath```
+
 Then reopen a new shell
