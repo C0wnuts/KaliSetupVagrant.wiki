@@ -25,7 +25,7 @@ Sometimes when the machine is launched, the clipboard shared between the host ma
 
 The installation of crackmapexec may sometimes not be completely finished.
 Si c'est le cas taper les commandes : 
-```pipx ensurepath```
-```pipx install crackmapexec --force```
-```pipx ensurepath```
+```pipx ensurepath
+pipx install crackmapexec --force
+pipx ensurepath```
 Then reopen a new shell
