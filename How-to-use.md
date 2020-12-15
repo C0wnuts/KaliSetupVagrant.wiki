@@ -1,6 +1,12 @@
 **The current vagrant file works with virtualbox. If you are using vmware, replace in the "Vagrantfile" :**
 
 ``` config.vm.provider "virtualbox" ``` by ``` config.vm.provider "vmware_desktop" ```
+
+After that you need to setup the vmware plugin ([full documentation](https://www.vagrantup.com/docs/providers/vmware/installation))
+
+* Install vagrant-vmware-desktop plugin ```vagrant plugin install vagrant-vmware-desktop```
+* Install vmware license : ```vagrant plugin license vagrant-vmware-desktop ~/license.lic```
+
 ## Procedure
 1. Install Vagrant : https://www.vagrantup.com/downloads.html
 2. git clone https://github.com/C0wnuts/KaliSetupVagrant.git
