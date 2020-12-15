@@ -1,3 +1,4 @@
+## VMWARE compatibility
 **The current vagrant file works with virtualbox. If you are using vmware, replace in the "Vagrantfile" :**
 
 ``` config.vm.provider "virtualbox" ``` by ``` config.vm.provider "vmware_desktop" ```
