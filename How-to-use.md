@@ -26,11 +26,11 @@ The default user can be one of the following (I don't know why sometimes it's on
 
 ## Clipboard bug
 
-Sometimes when the machine is launched, the clipboard shared between the host machine and the VM does not work. Once the VM is fully launched, just copy a string into the VM to initialize the clipboard of the VM and then copy a string into the host machine to initialize the host machine clipboard. You can now copy/paste informations between the VM and the host machine.
+Sometimes when the machine is launched, the clipboard shared between the host machine and the VM doesn't work properly. Once the VM is fully launched, just copy a string into the VM to initialize the clipboard of the VM and then copy a string into the host machine to initialize the host machine clipboard. You can now copy/paste informations between the VM and the host machine.
 
 ## Known installation issues
 
-The installation of crackmapexec may sometimes not be completely finished.
+The installation of crackmapexec may sometimes be broken.
 If this is the case, type the commands : 
 ```pipx ensurepath
 pipx install crackmapexec --force
