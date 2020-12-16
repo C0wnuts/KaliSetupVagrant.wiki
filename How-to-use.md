@@ -1,3 +1,11 @@
+## Procedure
+1. Install Vagrant : https://www.vagrantup.com/downloads.html
+2. git clone https://github.com/C0wnuts/KaliSetupVagrant.git
+3. Go inside KaliSetupVagrant directory with cmd
+4. Type : ``` vagrant up ```
+5. The first time you connect to the GUI of the VM, run the command : ```dpkg --configure -a --force-confnew```
+5. Enjoy
+
 ## VMWARE compatibility
 **The current vagrant file works with virtualbox. If you are using vmware, replace in the "Vagrantfile" :**
 
@@ -7,14 +15,6 @@ After that you need to setup the vmware plugin ([full documentation](https://www
 
 * Install vagrant-vmware-desktop plugin ```vagrant plugin install vagrant-vmware-desktop```
 * Install vmware license : ```vagrant plugin license vagrant-vmware-desktop ~/license.lic```
-
-## Procedure
-1. Install Vagrant : https://www.vagrantup.com/downloads.html
-2. git clone https://github.com/C0wnuts/KaliSetupVagrant.git
-3. Go inside KaliSetupVagrant directory with cmd
-4. Type : ``` vagrant up ```
-5. The first time you connect to the GUI of the VM, run the command : ```dpkg --configure -a --force-confnew```
-5. Enjoy
 
 ## User
 
