@@ -24,12 +24,9 @@ The default user can be one of the following (I don't know why sometimes it's on
 |  kali |   kali   |
 |vagrant|  vagrant |
 
-## Clipboard bug
-
-Sometimes when the machine is launched, the clipboard shared between the host machine and the VM doesn't work properly. Once the VM is fully launched, just copy a string into the VM to initialize the clipboard of the VM and then copy a string into the host machine to initialize the host machine clipboard. You can now copy/paste informations between the VM and the host machine.
-
 ## Known installation issues
 
+### CrackmapExec
 The installation of crackmapexec may sometimes be broken.
 If this is the case, type the following commands : 
 
@@ -40,3 +37,9 @@ If this is the case, type the following commands :
 3. ```pipx ensurepath```
 
 Then reopen a new shell
+
+***
+
+### Clipboard bug
+
+Sometimes when the machine is launched, the clipboard shared between the host machine and the VM doesn't work properly. Once the VM is fully launched, just copy a string into the VM to initialize the clipboard of the VM and then copy a string into the host machine to initialize the host machine clipboard. You can now copy/paste informations between the VM and the host machine.
