@@ -4,7 +4,12 @@
 3. Go inside KaliSetupVagrant directory with cmd
 4. Type : ``` vagrant up ``` 
 5. Wait until the deployment is fully completed
-6. The first time you connect to the GUI of the VM, run the command : ```dpkg --configure -a --force-confnew```
+6. The first time you connect to the GUI of the VM, run the commands : 
+
+    `dpkg --configure -a --force-confnew`
+
+    `pipx ensurepath`
+
 7. Enjoy
 
 ## VMWARE compatibility
@@ -26,20 +31,6 @@ The default user can be one of the following (I don't know why sometimes it's on
 |vagrant|  vagrant |
 
 ## Known installation issues
-
-### CrackmapExec
-The installation of crackmapexec may sometimes be broken.
-If this is the case, type the following commands : 
-
-1. ```pipx ensurepath```
-
-2. ```pipx install crackmapexec --force```
-
-3. ```pipx ensurepath```
-
-Then reopen a new shell
-
-***
 
 ### Clipboard bug
 
