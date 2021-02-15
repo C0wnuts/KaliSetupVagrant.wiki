@@ -32,6 +32,14 @@ The default user can be one of the following (I don't know why sometimes it's on
 
 ## Known installation issues
 
+## setup manually vulnx 
+
+`cd /opt/web/vulnx`
+
+`chmod +x ./install.sh`
+
+`./install.sh`
+
 ### Clipboard bug
 
 Sometimes when the machine is launched, the clipboard shared between the host machine and the VM doesn't work properly. Once the VM is fully launched, just copy a string into the VM to initialize the clipboard of the VM and then copy a string into the host machine to initialize the host machine clipboard. You can now copy/paste informations between the VM and the host machine.
